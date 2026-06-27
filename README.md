@@ -1,0 +1,175 @@
+# 🏦 Credit Risk Default Prediction System
+
+A Machine Learning-powered web application that predicts the probability of loan default using applicant financial information. The system uses a **Balanced Random Forest Classifier** to estimate default probability, generate a credit score, and assign a credit rating.
+
+Built with **Python, Streamlit, Scikit-learn, Pandas, and NumPy**.
+
+---
+
+## 📌 Features
+
+* Predicts loan default probability
+* Generates a credit score
+* Assigns a credit rating
+* Interactive Streamlit web application
+* Automatic feature engineering
+* Real-time predictions
+* Clean and user-friendly interface
+
+---
+
+## 🧠 Machine Learning Pipeline
+
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Feature Engineering
+* One-Hot Encoding
+* Feature Scaling using MinMaxScaler
+* Balanced Random Forest Classifier
+* Model Serialization using Joblib
+
+---
+
+## 📊 Input Features
+
+* Age
+* Annual Income
+* Loan Amount
+* Loan Tenure (Months)
+* Residence Type
+* Loan Purpose
+* Loan Type
+* Number of Open Loan Accounts
+* Credit Utilization Ratio
+* Delinquency Ratio
+
+---
+
+## ⚙️ Engineered Features
+
+* Loan-to-Income Ratio
+* Monthly Installment
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Streamlit
+* Pandas
+* NumPy
+* Scikit-learn
+* Imbalanced-learn
+* Joblib
+
+---
+
+## 📁 Project Structure
+
+```text
+credit-risk-default-prediction/
+│
+├── artifacts/
+│   └── brf_model.pkl
+│
+├── notebooks/
+│   └── credit_risk_final_model.ipynb
+│
+├── screenshots/
+│   ├── home.png
+│   ├── prediction.png
+│   └── high_risk.png
+│
+├── app.py
+├── prediction_helper.py
+├── credit_risk_data.csv
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+## 🚀 Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/jeetheshpoojary/credit-risk-default-prediction.git
+```
+
+### Move into the project directory
+
+```bash
+cd credit-risk-default-prediction
+```
+
+### Install the required packages
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 🤖 Model Information
+
+**Algorithm**
+
+* Balanced Random Forest Classifier
+
+**Preprocessing**
+
+* One-Hot Encoding
+* MinMax Scaling
+
+**Outputs**
+
+* Default Probability
+* Credit Score
+* Credit Rating
+
+---
+
+## 📸 Application Preview
+
+> Add screenshots inside the `screenshots/` folder and update the filenames if needed.
+
+### Home Page
+
+![Home](screenshots/home.png)
+
+### Prediction Result
+
+![Prediction](screenshots/prediction.png)
+
+---
+
+## 📈 Future Improvements
+
+* SHAP Explainability
+* Feature Importance Visualization
+* PDF Report Generation
+* Interactive Dashboard
+* Model Monitoring
+
+---
+
+## 👨‍💻 Author
+
+**Jithesh J Poojary**
+
+BCA Graduate | Aspiring Data Scientist
+
+* GitHub: https://github.com/jeetheshpoojary
+* LinkedIn: https://www.linkedin.com/in/jeethesh-j-poojary/
+
+---
+
+## ⭐ If you found this project useful, consider giving it a star!
