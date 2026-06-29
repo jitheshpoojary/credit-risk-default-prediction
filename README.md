@@ -1,65 +1,70 @@
-# 🏦 Credit Risk Default Prediction System
+# 🏦 Credit Risk Default Prediction
 
-A Machine Learning-powered web application that predicts the probability of loan default using applicant financial information. The system uses a **Balanced Random Forest Classifier** to estimate default probability, generate a credit score, and assign a credit rating.
-
-Built with **Python, Streamlit, Scikit-learn, Pandas, and NumPy**.
+An end-to-end **Machine Learning** project that predicts the probability of loan default using customer financial and credit-related information. The project includes data preprocessing, exploratory data analysis, feature engineering, model development, evaluation, and business-oriented credit risk analysis.
 
 ---
 
-## 📌 Features
+## 📌 Project Overview
 
-* Predicts loan default probability
-* Generates a credit score
-* Assigns a credit rating
-* Interactive Streamlit web application
-* Automatic feature engineering
-* Real-time predictions
-* Clean and user-friendly interface
+This project develops a robust credit risk prediction model to identify high-risk borrowers before loan approval. Multiple machine learning models were evaluated, and the **Balanced Random Forest** model was selected as the final model based on its strong predictive performance and stability.
+
+The project also extends beyond prediction by estimating:
+
+* Probability of Default (PD)
+* Loss Given Default (LGD)
+* Exposure at Default (EAD)
+* Expected Loss (EL)
 
 ---
 
-## 🧠 Machine Learning Pipeline
+## 🚀 Features
 
-* Data Cleaning
+* Data Cleaning & Preprocessing
 * Exploratory Data Analysis (EDA)
 * Feature Engineering
-* One-Hot Encoding
-* Feature Scaling using MinMaxScaler
-* Balanced Random Forest Classifier
-* Model Serialization using Joblib
+* Feature Selection (VIF & WOE-IV)
+* Multiple Model Comparison
+* Hyperparameter Tuning
+* Model Evaluation
+* Business Impact Analysis
+* Portfolio Risk Segmentation
 
 ---
 
-## 📊 Input Features
+## 🤖 Models Evaluated
 
-* Age
-* Annual Income
-* Loan Amount
-* Loan Tenure (Months)
-* Residence Type
-* Loan Purpose
-* Loan Type
-* Number of Open Loan Accounts
-* Credit Utilization Ratio
-* Delinquency Ratio
+* Logistic Regression
+* XGBoost
+* Balanced Random Forest *(Final Model)*
 
 ---
 
-## ⚙️ Engineered Features
+## 📊 Model Evaluation
 
-* Loan-to-Income Ratio
-* Monthly Installment
+The final model was evaluated using:
+
+* Confusion Matrix
+* ROC-AUC Score
+* Precision, Recall & F1-Score
+* Cross Validation
+* KS Statistic
+* Decision Threshold Analysis
+* Feature Importance
 
 ---
 
-## 🛠️ Technologies Used
+## 🧰 Technologies Used
 
 * Python
-* Streamlit
 * Pandas
 * NumPy
+* Matplotlib
+* Seaborn
 * Scikit-learn
 * Imbalanced-learn
+* XGBoost
+* Optuna
+* SHAP
 * Joblib
 
 ---
@@ -73,16 +78,15 @@ credit-risk-default-prediction/
 │   └── brf_model.pkl
 │
 ├── notebooks/
-│   └── credit_risk_final_model.ipynb
+│   └── bank_credit_risk_prediction_model.ipynb
 │
 ├── screenshots/
-│   ├── home.png
-│   ├── prediction.png
-│   └── high_risk.png
+│   ├── best_model_confusion_matrix.png
+│   ├── best_model_decision_thresholds.png
+│   ├── best_model_feature_importance.png
+│   ├── best_model_roc_auc.png
+│   └── best_threshold_analysis.png
 │
-├── app.py
-├── prediction_helper.py
-├── credit_risk_data.csv
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -90,86 +94,26 @@ credit-risk-default-prediction/
 
 ---
 
-## 🚀 Installation
+## 📸 Project Screenshots
 
-### Clone the repository
+Screenshots of the final model evaluation are available in the **`screenshots/`** directory, including:
 
-```bash
-git clone https://github.com/jeetheshpoojary/credit-risk-default-prediction.git
-```
-
-### Move into the project directory
-
-```bash
-cd credit-risk-default-prediction
-```
-
-### Install the required packages
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the application
-
-```bash
-streamlit run app.py
-```
-
----
-
-## 🤖 Model Information
-
-**Algorithm**
-
-* Balanced Random Forest Classifier
-
-**Preprocessing**
-
-* One-Hot Encoding
-* MinMax Scaling
-
-**Outputs**
-
-* Default Probability
-* Credit Score
-* Credit Rating
-
----
-
-## 📸 Application Preview
-
-> Add screenshots inside the `screenshots/` folder and update the filenames if needed.
-
-### Home Page
-
-![Home](screenshots/home.png)
-
-### Prediction Result
-
-![Prediction](screenshots/prediction.png)
-
----
-
-## 📈 Future Improvements
-
-* SHAP Explainability
-* Feature Importance Visualization
-* PDF Report Generation
-* Interactive Dashboard
-* Model Monitoring
+* Confusion Matrix
+* ROC Curve
+* Feature Importance
+* Decision Threshold Analysis
+* Best Threshold Performance
 
 ---
 
 ## 👨‍💻 Author
 
-**Jithesh J Poojary**
+**Jithesh J. Poojary**
 
-BCA Graduate | Aspiring Data Scientist
+**GitHub:** https://github.com/jitheshpoojary
 
-* GitHub: https://github.com/jeetheshpoojary
-* LinkedIn: https://www.linkedin.com/in/jeethesh-j-poojary/
+**LinkedIn:** https://www.linkedin.com/in/jeethesh-j-poojary/
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a star!
+⭐ **If you found this project helpful, consider giving it a Star!**
