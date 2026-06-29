@@ -112,8 +112,7 @@ Screenshots of the final model evaluation are available in the **`screenshots/`*
 
 **GitHub:** https://github.com/jitheshpoojary
 
-**LinkedIn:** https://www.linkedin.com/in/jeethesh-j-poojary/
-
+**LinkedIn:** https://www.linkedin.com/in/jeethesh-j-poojary-b6bab42ba?utm_source=share_via&utm_content=profile&utm_medium=member_android
 ---
 
 ⭐ **If you found this project helpful, consider giving it a Star!**
